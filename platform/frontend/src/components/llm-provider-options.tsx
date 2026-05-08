@@ -30,7 +30,7 @@ export function LlmProviderOptionLabel({
         alt={name}
         width={16}
         height={16}
-        className="rounded dark:invert"
+        className="rounded dark:invert object-contain"
       />
       <span>{name}</span>
       {showComingSoon && (
@@ -70,7 +70,7 @@ export function LlmProviderApiKeyOptionLabel({
         alt={providerName}
         width={16}
         height={16}
-        className="rounded dark:invert"
+        className="rounded dark:invert object-contain"
       />
       <span>{keyName}</span>
       {secondaryLabel && (
